@@ -43,7 +43,7 @@ public class InvertBinaryTree {
         return root;
     }
 
-    public static class TreeNode {
+    private static class TreeNode {
         int val;
         TreeNode left;
         TreeNode right;
